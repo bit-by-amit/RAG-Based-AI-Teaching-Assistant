@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated media and transcript data
+videos/
+audios/
+jsons/
+*.mp3
+*.mp4
+
+# Generated embeddings and outputs
+*.joblib
+prompt.txt
+response.txt
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
